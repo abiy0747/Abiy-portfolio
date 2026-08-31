@@ -39,7 +39,7 @@ export default function Navbar() {
             href="#contact"
             className="group flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm text-white transition-all hover:bg-white/10"
           >
-            Let's Talk
+            {"Let's Talk"}
             <ArrowUpRight
               size={16}
               className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"

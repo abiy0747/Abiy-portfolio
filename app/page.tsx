@@ -1,13 +1,15 @@
-import Navbar from "@/components/Navbar";
-
+import Hero from "@/components/Hero";
+import ProjectsSection from "@/components/ProjectsSection";
+import TechStackSection from "@/components/TechStackSection";
+import ContactSection from "@/components/ContactSection";
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#080808] text-white">
-      <Navbar />
-
-      <section className="flex min-h-screen items-center justify-center">
-        <h1 className="text-5xl font-semibold">Abiy</h1>
-      </section>
+    <main className="bg-[#050505]">
+      <Hero />
+      <ProjectsSection />
+       <TechStackSection />
+      <ContactSection />
+      
     </main>
   );
 }
