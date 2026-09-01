@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowUpRight,
+  Download,
   FolderGit,
   Home,
   Layers,
@@ -237,7 +238,7 @@ export default function Hero() {
             {/* Buttons */}
             <div className="mb-8 flex flex-col gap-3 sm:mb-12 sm:flex-row sm:flex-wrap sm:gap-4">
               <Link
-                href="#work"
+                href="#projects"
                 className="group flex items-center gap-3 bg-[#00ff66] px-4 py-2.5 text-xs font-bold text-black shadow-[0_0_25px_rgba(0,255,102,0.15)] transition-all hover:shadow-[0_0_45px_rgba(0,255,102,0.35)] sm:gap-4 sm:px-7 sm:py-4 sm:text-sm"
               >
                 VIEW MY WORK
@@ -259,6 +260,19 @@ export default function Hero() {
                   className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
                 />
               </Link>
+
+              <a
+                href="/Abiy-Tilahun-CV.pdf"
+                download
+                className="group flex items-center gap-3 border border-[#00ff66]/30 px-4 py-2.5 text-xs text-[#00ff66] transition-all hover:border-[#00ff66]/60 hover:bg-[#00ff66]/10 sm:gap-4 sm:px-7 sm:py-4 sm:text-sm"
+              >
+                DOWNLOAD CV
+
+                <Download
+                  size={18}
+                  className="transition-transform group-hover:-translate-y-0.5"
+                />
+              </a>
             </div>
 
             {/* Statistics */}
@@ -406,48 +420,7 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Social links */}
-      <div className="absolute bottom-0 left-0 z-30 hidden border-r border-t border-white/[0.06] bg-black/30 px-10 py-6 lg:block">
-        <div className="flex items-center gap-8">
-
-          {/* GitHub */}
-          <Link
-            href="https://github.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-            className="flex h-6 w-6 items-center justify-center rounded-full border border-white/30 text-[9px] font-bold text-white/50 transition-all hover:border-[#00ff66] hover:text-[#00ff66]"
-          >
-            GH
-          </Link>
-
-          {/* LinkedIn */}
-          <Link
-            href="https://linkedin.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-            className="flex h-6 w-6 items-center justify-center rounded-sm border border-white/30 text-[9px] font-bold text-white/50 transition-all hover:border-[#00ff66] hover:text-[#00ff66]"
-          >
-            in
-          </Link>
-
-          {/* Email */}
-          <Link
-            href="#contact"
-            aria-label="Email"
-            className="text-white/40 transition-colors hover:text-[#00ff66]"
-          >
-            <Mail size={20} />
-          </Link>
-
-        </div>
-      </div>
-
-      {/* Corner decoration */}
-      <div className="absolute bottom-0 right-0 hidden h-20 w-20 border-l border-t border-[#00ff66]/20 lg:block">
-        <div className="absolute right-3 top-3 h-2 w-2 bg-[#00ff66] shadow-[0_0_10px_#00ff66]" />
-      </div>
+      
     </section>
   );
 }
